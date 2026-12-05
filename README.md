@@ -1,2 +1,4 @@
 # RISC-V-Processor-4-Core-32-Bit-Pipelined-
-Design &amp; Simulation of a 4 core , 32 bit RISC V Processor w a 5 stage pipeline - implemented and simulated in Verilog HDL.
+A 4-core, 32-bit RISC-V processor implemented in Verilog HDL, featuring a classic 5-stage instruction pipeline. 
+Includes RTL design, testbench-based simulation, and architectural documentation. 
+Implemented based on RV32I ISA.
