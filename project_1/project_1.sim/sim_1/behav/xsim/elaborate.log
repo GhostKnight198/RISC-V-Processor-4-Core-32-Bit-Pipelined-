@@ -1,0 +1,17 @@
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe -wto b6fbd4c4d1a24c369c383d569cd32cc2 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_riscv_4core_behav xil_defaultlib.tb_riscv_4core xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.riscv_5stage_core
+Compiling module xil_defaultlib.riscv_5stage_core(RESET_PC=32'b0...
+Compiling module xil_defaultlib.riscv_5stage_core(RESET_PC=32'b0...
+Compiling module xil_defaultlib.riscv_5stage_core(RESET_PC=32'b0...
+Compiling module xil_defaultlib.riscv_4core_cpu
+Compiling module xil_defaultlib.tb_riscv_4core
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_riscv_4core_behav
