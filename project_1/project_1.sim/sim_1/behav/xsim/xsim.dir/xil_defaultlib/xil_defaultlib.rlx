@@ -1,8 +1,0 @@
-0.6
-2019.1
-May 24 2019
-15:06:07
-C:/HDL/GH Doc Stuff/RISCV_4C_32B/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1558713910,verilog,,,,glbl,,,,,,,,
-C:/HDL/GH Doc Stuff/RISCV_4C_32B/project_1/project_1.srcs/sim_1/new/tb_rv.v,1796453283,verilog,,,,tb_riscv_4core,,,,,,,,
-C:/HDL/GH Doc Stuff/RISCV_4C_32B/project_1/project_1.srcs/sources_1/new/RV_4Core.v,1796462855,verilog,,C:/HDL/GH Doc Stuff/RISCV_4C_32B/project_1/project_1.srcs/sources_1/new/RV_5PL.v,,riscv_4core_cpu,,,,,,,,
-C:/HDL/GH Doc Stuff/RISCV_4C_32B/project_1/project_1.srcs/sources_1/new/RV_5PL.v,1796453230,verilog,,C:/HDL/GH Doc Stuff/RISCV_4C_32B/project_1/project_1.srcs/sim_1/new/tb_rv.v,,riscv_5stage_core,,,,,,,,

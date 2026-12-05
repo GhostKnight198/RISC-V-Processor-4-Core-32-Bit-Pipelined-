@@ -1,1 +1,0 @@
--wto "b6fbd4c4d1a24c369c383d569cd32cc2" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_riscv_4core_behav" "xil_defaultlib.tb_riscv_4core" "xil_defaultlib.glbl" -log "elaborate.log" 
