@@ -44,7 +44,7 @@ The design implements a selected subset of the RV32I base integer instruction se
 | MEM   | Data Memory Access |
 | WB    | Register Write Back |
 
-The ALU, instruction decoder, register file, forwarding logic and hazard detection logic are integrated within each processor-core module.
+The ALU, instruction decoder, register file, forwarding logic and hazard detection logic are integrated within each processor-core module rather being declared as separate modules.
 
 ## 4. Supported Instructions
 
@@ -121,13 +121,13 @@ Potential extensions include:
 - Improved shared-memory arbitration.
 - Cache implementation.
 - Performance analysis and pipeline optimisation.
-- Hardware synthesis and FPGA implementation.
 
 ## 10. References
 
 - RISC-V Instruction Set Manual: https://riscv.org/technical/specifications/
 - RISC-V International: https://riscv.org/
 - Xilinx Vivado Design Suite documentation: https://docs.amd.com/
+- Computer Organization & Design - Patterson & Henessey (RISC V Edition - Textbook )
 
 ---
 
