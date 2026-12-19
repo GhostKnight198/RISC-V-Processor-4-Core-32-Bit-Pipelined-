@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_riscv_4core_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_riscv_4core" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="662210527fs"></ZoomEndTime>
+      <Cursor1Time time="466000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="234"></NameColumnWidth>
+      <ValueColumnWidth column_width="216"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="26" />
+   <wvobject fp_name="/tb_riscv_4core/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/pc0" type="array">
+      <obj_property name="ElementShortName">pc0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/pc1" type="array">
+      <obj_property name="ElementShortName">pc1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/pc2" type="array">
+      <obj_property name="ElementShortName">pc2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/pc3" type="array">
+      <obj_property name="ElementShortName">pc3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wa0" type="array">
+      <obj_property name="ElementShortName">wa0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wa0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wa1" type="array">
+      <obj_property name="ElementShortName">wa1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wa1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wa2" type="array">
+      <obj_property name="ElementShortName">wa2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wa2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wa3" type="array">
+      <obj_property name="ElementShortName">wa3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wa3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wd0" type="array">
+      <obj_property name="ElementShortName">wd0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wd0[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wd1" type="array">
+      <obj_property name="ElementShortName">wd1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wd1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wd2" type="array">
+      <obj_property name="ElementShortName">wd2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wd2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/wd3" type="array">
+      <obj_property name="ElementShortName">wd3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wd3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/we0" type="logic">
+      <obj_property name="ElementShortName">we0</obj_property>
+      <obj_property name="ObjectShortName">we0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/we1" type="logic">
+      <obj_property name="ElementShortName">we1</obj_property>
+      <obj_property name="ObjectShortName">we1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/we2" type="logic">
+      <obj_property name="ElementShortName">we2</obj_property>
+      <obj_property name="ObjectShortName">we2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/we3" type="logic">
+      <obj_property name="ElementShortName">we3</obj_property>
+      <obj_property name="ObjectShortName">we3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/core0/pc" type="array">
+      <obj_property name="ElementShortName">pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/core0/ifid_valid" type="logic">
+      <obj_property name="ElementShortName">ifid_valid</obj_property>
+      <obj_property name="ObjectShortName">ifid_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/core0/ifid_instr" type="array">
+      <obj_property name="ElementShortName">ifid_instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ifid_instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/core0/exmem_valid" type="logic">
+      <obj_property name="ElementShortName">exmem_valid</obj_property>
+      <obj_property name="ObjectShortName">exmem_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/core0/memwb_valid" type="logic">
+      <obj_property name="ElementShortName">memwb_valid</obj_property>
+      <obj_property name="ObjectShortName">memwb_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_riscv_4core/dut/core0/idex_valid" type="logic">
+      <obj_property name="ElementShortName">idex_valid</obj_property>
+      <obj_property name="ObjectShortName">idex_valid</obj_property>
+   </wvobject>
+</wave_config>

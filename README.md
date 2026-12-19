@@ -15,6 +15,8 @@ The four cores operate independently, with individual program counters and archi
 
 The design implements a selected subset of the RV32I base integer instruction set.
 
+The Project's Zip File is included (*'Processor.zip'*)
+
 ## 2. Objectives
 
 - Design a four-core processor architecture using Verilog HDL.
@@ -108,19 +110,24 @@ Refer to `documentation/verification_report.md` for the test methodology, detail
 - Only a selected subset of RV32I instructions is implemented.
 - The design does not implement the complete RV32I specification.
 - Instruction and data memories are simplified shared simulation memories.
-- There is no cache hierarchy.
-- Shared-memory access does not implement a general-purpose arbitration or bus protocol.
+- There is no cache hierarchy or cache coherence mechanism.
+- Shared-memory access uses simplified fixed-priority handling rather than a general-purpose bus or arbitration protocol.
+- No dedicated external I/O subsystem or peripheral interfaces are implemented.
 - Verification coverage is limited to the test cases currently implemented.
+- Validation is limited to RTL behavioral simulation; synthesis and hardware implementation remain incomplete.
 
-## 9. Future Work
+## 9. Potential Future Work
 
-Potential extensions include:
+Potential extensions to the current architecture include:
 
 - Broader RV32I instruction support.
-- More extensive hazard and forwarding verification.
-- Improved shared-memory arbitration.
-- Cache implementation.
-- Performance analysis and pipeline optimisation.
+- More extensive hazard handling and forwarding verification.
+- Improved shared-memory arbitration and interconnect architecture.
+- Cache implementation and cache coherence mechanisms.
+- Integration of memory-mapped peripherals and external I/O interfaces.
+- Expanded functional verification, including randomized and formal testing.
+- Performance analysis and pipeline optimization.
+- Synthesis, timing analysis and FPGA implementation.
 
 ## 10. References
 
